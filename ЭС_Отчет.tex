@@ -1,0 +1,654 @@
+\documentclass[11pt,a4paper,final]{article} 
+\usepackage[english, russian]{babel}
+\usepackage[final]{pdfpages}
+\usepackage{textcomp,enumitem}
+\usepackage{amsmath,amsthm,amssymb}
+\usepackage{fancyhdr}
+\usepackage{upgreek}
+\usepackage{tipa}
+\usepackage{tikz}
+\usepackage{graphics}
+\usepackage{pgfplots}
+\usepackage{indentfirst}
+\usepackage[unicode, pdftex, colorlinks, urlcolor=blue]{hyperref}
+\usepackage[T2A]{fontenc}
+\usepackage[utf8]{inputenc} 
+\usepackage[left=2cm,right=2cm,top=2cm,bottom=2cm,bindingo ffset=0cm, 
+%showframe
+]{geometry}
+\usepackage{amsmath,amssymb,cmap,pgfplots,pgfplotstable}
+
+\usetikzlibrary{arrows,calc,intersections}
+\addto\captionsrussian{\def\refname{}}
+\pgfplotsset{compat=newest}
+\pgfplotsset{compat=1.9}
+\linespread{1.5}
+\pagestyle{plain}
+\usepackage{listings}
+\usepackage{listingsutf8}
+
+\lstset{
+	basicstyle=\ttfamily\small,
+	keywordstyle=\color{blue},
+	commentstyle=\color{green},
+	stringstyle=\color{red},
+	showstringspaces=false,
+	breaklines=true,
+	frame=single,
+	inputencoding=utf8,
+	literate={да}{{\cyrd\cyra}}2 {нет}{{\cyrn\cyre\cyrt}}3
+}
+
+
+
+
+\begin{document}
+	\thispagestyle{empty}
+	\begin{center}
+		{\normalsize МИНОБРНАУКИ РОССИИ}
+		{\normalsize ФЕДЕРАЛЬНОЕ ГОСУДАРСТВЕННОЕ БЮДЖЕТНОЕ ОБРАЗОВАТЕЛЬНОЕ УЧРЕЖДЕНИЕ}
+		
+		\vspace{7pt}
+		
+		{\normalsize ВЫСШЕГО ПРОФЕССИОНАЛЬНОГО ОБРАЗОВАНИЯ}
+		
+		\vspace{3pt}
+		
+		{\normalsize \bf <<САНКТ-ПЕТЕРБУРГСКИЙ ПОЛИТЕХНИЧЕСКИЙ УНИВЕРСИТЕТ ПЕТРА ВЕЛИКОГО>>}
+		
+		\vspace{1pt}
+		
+		{\normalsize Институт компьютерных наук и кибербезопасности}
+		
+		\vspace{7pt}
+		
+		{\normalsize Высшая школа технологий искусственного интеллекта}
+		
+		\vspace{7pt}
+		
+		{\normalsize Направление 02.03.01 Математика и компьютерные науки}
+		
+		\vspace{75pt}
+		
+		{\normalsize ОТЧЕТ ПО КУРСОВОЙ РАБОТЕ}
+		
+		\vspace{5pt}
+		{\normalsize по дисциплине Теория графов}
+		
+		\vspace{5pt}
+		{\Large \bf Реализация эксперной системы по выбору пиццы \par}
+		\vspace{15pt}
+		{\normalsize }
+		
+		\hfill \break
+		\hfill \break
+	\end{center}
+	
+	\small{ 
+		\begin{tabular}{lrrl}
+			\hspace{-1cm}
+	        \\Студент, группа 5130201/30102 & \hspace{3cm} & \underline{\hspace{3cm}} &Санько В.В. \\\\
+			\vspace{17pt}
+			\hspace{-1cm}
+			\\ Преподаватель: & \hspace{3cm} & \underline{\hspace{3cm}} & Востров А.В. \\
+			\\\\
+			&&\hspace{5cm}
+		\end{tabular}
+		\begin{flushright}
+			<<\underline{\hspace{1cm}}>>\underline{\hspace{2.5cm}} 2025г.
+		\end{flushright}
+	}
+	
+	\hfill \break
+	\hfill \break
+	\begin{center} \small{Санкт-Петербург, 2025} \end{center}
+	\thispagestyle{empty}
+	
+	
+	\newpage
+	\tableofcontents
+	
+	\newpage
+	\section* {Введение}
+	\addcontentsline{toc}{section}{Введение}
+    
+    \par Экспертные системы — это интеллектуальные системы, использующие знания специалистов для решения сложных задач в определенной области.
+    Они имитируют рассуждения эксперта и помогают принимать решения, как если бы вы консультировались с ним лично.
+    \par В рамках данной курсовой работы была разработана экспертная система на базе CLIPS, которая помогает клиентам выбрать подходяшую пиццу на основе их предпочтений.
+    \par Требуется построить продукционную модель экспертной системы для выбора пиццы и согласовать её с преподавателем.
+    После этого реализовать экспертную систему средствами CLIPS. Минимальное количество ярусов дерева - 4 (не считая корня), не менее 30 узлов.
+    
+   % \newpage
+   %\section* {Постановка задачи}
+   % \addcontentsline{toc}{section}{Постановка задачи}
+    
+    	\newpage
+    \section{Анализ предметной области}
+    
+    \subsection*{Область применения}
+    
+    Экспертная система разработана для сферы общественного питания, для пиццерии Pizza Mafia. Система решает проблему выбора пиццы из большого ассортимента (30+ видов пицц) на основе предпочтений пользователя. 
+    
+    \subsection*{Классификация параметров пиццы}
+    \textbf{Основные критерии:}
+    \begin{enumerate}
+    	\item Размер (25 см, 30 см, 35-40 см)
+    	\item Тип теста (тонкое, толстое, с сыром)
+    	\item Тип начинки (мясная, морепродукты, вегетарианская)
+    	\item Вкусовой профиль (острая, неострая)
+    \end{enumerate}
+    
+    \hspace{4cm}
+    \par В качестве источника знаний взято актуальное меню пиццерии Pizza Mafia \href{https://3332222.ru}{*} на момнент 04.10.2025, с учетом популярности позиций. Модель построена на основе технологической карты приготовления пиццы. Ниже предоставлен список всех возможных ответов: 
+    \begin{itemize}
+    	\item Биф хот чилли пеппер
+    	\item С лососем и рукколой
+    	\item Горыныч
+    	\item Мясная с грибами
+    	\item Сырная с цыпленком
+    	\item Том ям с креветками
+    	\item 4 сыра
+    	\item Груша горгонзола
+    	\item Пикантная
+    	\item Джорджия
+    	\item Маргарита
+    \end{itemize}
+    % \item По-корейски
+    % \item Королевская
+    %  \item Пепперони пиканто
+    %    	\item Охотничья
+    
+    
+    
+	\newpage    
+    \section{Математическое описание}
+    
+    \subsection{Экспертные системы}
+    
+    Экспертные системы (ЭС) — это компьютерные программы, которые имитируют навыки и знания эксперта в конкретной области. Они предназначены для решения сложных задач, которые обычно требуют человеческого опыта и интуиции. Струкиура ЭС представлена на Рис.\ref{fig:structure}.
+     \par Особенности экспертных систем:
+    
+    \begin{itemize}
+    	\item \textbf{База знаний}: В основе ЭС лежит база знаний, содержащая информацию, полученную от экспертов. Она включает факты, правила, эвристики и другие данные, необходимые для решения задач в определённой области.
+    	
+    	\item \textbf{Механизм вывода}: Эта часть системы использует базу знаний для анализа информации, предоставленной пользователем, и формулирует выводы или рекомендации.
+    	
+    	\item \textbf{Интерфейс пользователя}: ЭС имеет простой и удобный интерфейс, который позволяет пользователям взаимодействовать с системой, задавать вопросы и получать понятные ответы.
+    	
+    	\item \textbf{Объяснительный механизм}: ЭС могут объяснять свои рассуждения и решения, что делает их более прозрачными и понятными для пользователей.
+    	
+    	\item \textbf{Способность к обучению}: Некоторые ЭС могут обучаться на новых данных и совершенствовать свои знания с течением времени.
+    \end{itemize}
+   
+	\begin{figure}[h]
+		\centering
+		\includegraphics[width=0.75\linewidth]{/Users/Seva/Polytech/ЭС/3.png}
+		\caption{Структура экспертной системы}
+		\label{fig:structure}
+	\end{figure}
+    
+    \subsection{Продукционная модель}
+    
+    Продукционная модель - это форма представления знаний в экспертных системах, основанная на правилах, называемых продукциями.
+    
+    Продукционная модель состоит из набора правил вида:
+    
+    \textbf{ЕСЛИ} (условие) \textbf{ТО} (действие1) \textbf{ИНАЧЕ} (действие2)
+    
+  
+    	\par Условие описывает ситуацию или факт, который должен быть истинным, чтобы правило сработало.
+    	
+    	\par Действие (консеквент) указывает, что произойдет, если условие выполняется. Это может быть вывод нового факта, изменение значения переменной, выполнение определенной операции.
+    
+    
+    \subsection{Бинарное дерево решений в экспертных системах}
+    
+    Бинарное дерево решений — это структура данных, используемая в экспертных системах для представления знаний и принятия решений. Она представляет собой иерархическую структуру, состоящую из узлов и ветвей, напоминающую перевернутое дерево.
+    
+    Структура бинарного дерева решений:
+    
+    \begin{itemize}
+    	\item \textbf{Корневой узел}: Вершина дерева, содержащая начальный вопрос или критерий.
+    	
+    	\item \textbf{Внутренние узлы}: Представляют собой вопросы или критерии, которые используются для разбиения данных на подмножества.
+    	
+    	\item \textbf{Ветви}: Соединяют узлы и представляют собой возможные ответы на вопросы в узлах.
+    	
+    	\item \textbf{Листовые узлы (терминальные узлы)}: Содержат окончательное решение или вывод, полученный на основе ответов на вопросы во внутренних узлах.
+    \end{itemize}
+    
+	
+	\newpage
+	\section{Проектирование экспертной системы}
+	
+	\subsection*{Архитектура системы}
+	\par Реализована база знаний в формате продукционная модель (правила IF-THEN-ELSE)
+	\par Реализована модель представления знаний в формате бинарного дерева решений.
+	
+	\par Реализована подсистема вывода механизмом прямого вывода.
+	
+	\par Реализована интерфейс пользователя типа диалогового консольного интерфейса.
+	
+	\par Элементы объяснительный механизм и интеллектуальный редактор исключены из системы.
+	
+	\par Роли эксперта и инженера по знаниям  выполняет разработчик.
+
+	\textbf{Компоненты ЭС:}
+	\begin{enumerate}
+		\item База знаний (продукционные правила)
+		\item Механизм вывода (прямой вывод)
+		\item Пользовательский интерфейс (диалог)
+	\end{enumerate}
+	
+	\textbf{Дерево решений:}
+	\par  Уровень 1: Выбор размера → Уровень 2: Уточнение размера → Уровень 3: Выбор теста → 
+	\par Уровень 4: Выбор начинки → Уровень 5: Уточнение предпочтений
+	
+	\par Всего 18 вопросов, глубина 5 уровней и 35 узлов, см. Рис. \ref{sec:tree}.
+	
+	\vspace{0.5cm}
+	\begin{figure}[h]
+		\centering
+		\includegraphics[width=\linewidth]{/Users/Seva/Polytech/ЭС/pizza.png} \\
+		\caption{Бинарное дерево}
+		\label{sec:tree}
+	\end{figure}
+	
+	
+	\newpage
+	\section{Реализация в среде CLIPS}
+		
+	\subsection*{Вспомогательные функции}
+	
+	\begin{verbatim}
+		(deffunction member (?item $?list)
+		(if (lexemep ?item)
+		then (bind ?item (lowcase ?item)))
+		(member$ ?item ?list))
+		
+		(deffunction ask-question (?question $?allowed-values)
+		(printout t ?question)
+		(bind ?answer (read))
+		(if (lexemep ?answer)
+		then (bind ?answer (lowcase ?answer)))
+		(while (not (member ?answer ?allowed-values)) do
+		(printout t ?question)
+		(bind ?answer (read))
+		(if (lexemep ?answer)
+		then (bind ?answer (lowcase ?answer))))
+		?answer)
+		
+		(deffunction yesno (?question)
+		(bind ?response (ask-question ?question да нет д н))
+		(if (or (eq ?response да) (eq ?response д))
+		then да
+		else нет))
+	\end{verbatim}
+	
+	\subsection*{Определение функций}
+	
+	\begin{itemize}
+		\item \textbf{«member»} – функция проверяет, является ли элемент членом списка. При этом она приводит элемент к нижнему регистру, если это строка.
+		
+		\item \textbf{«ask-question»} – функция задает вопрос пользователю и считывает ответ. Приводит ответ к нижнему регистру, если это строка, и проверяет, является ли ответ допустимым (входит в список ‘?allowed-values’). Если нет, вопрос задается снова.
+		
+		\item \textbf{«yesno»} – функция задает вопрос, на который можно ответить "да" или "нет". Возвращает ‘да’, если ответ положительный, и ‘нет’ в противном случае.
+		
+	\end{itemize}
+	
+	\subsection*{Основные правила системы}
+
+	\begin{verbatim}
+		(defrule restart-system
+		?r <- (restart)
+		=>
+		(retract ?r)
+		(printout t "Хотите выбрать другую пиццу? (да/нет): ")
+		(bind ?answer (read))
+		(if (or (eq ?answer да) (eq ?answer д)) then
+		(reset)
+		(assert (size-large (yesno "Пицца большого размера? (35-40см) (да/нет) - ")))
+		else
+		(printout t crlf "Приятного аппетита!" crlf)
+		(halt)))
+		
+		(defrule print-rec
+		(declare (salience 1000))
+		?rec <- (rec ?pizza)
+		=>
+		(printout t crlf crlf "=== ВАША ИДЕАЛЬНАЯ ПИЦЦА ===" crlf)
+		(printout t "Рекомендуем: " ?pizza crlf crlf)
+		(retract ?rec)
+		(assert (restart)))
+		
+		(defrule start-system ""
+		(not (size-large ?))
+		(not (rec ?))
+		(not (restart ?)) =>
+		(printout t crlf "=== ВЫБОР ИДЕАЛЬНОЙ ПИЦЦЫ ===" crlf)
+		(printout t "Ответьте на несколько вопросов" crlf crlf)
+		(assert (size-large (yesno "Пицца большого размера? (35-40см) (да/нет) - "))))
+	\end{verbatim}
+
+	
+	\subsection{Классификация правил}
+	
+	\begin{itemize}
+		\item \textbf{Правила определения размера} – обрабатывают выбор размера пиццы (25см, 30см, 35-40см)
+		\item \textbf{Правила выбора теста} – определяют предпочтения по типу теста (тонкое/толстое)
+		\item \textbf{Правила выбора начинки} – классифицируют начинки по типам: мясные, морепродукты, вегетарианские
+		\item \textbf{Правила определения остроты} – обрабатывают предпочтения по остроте
+		\item \textbf{Правила рекомендаций} – выдают финальные рекомендации по пицце
+	\end{itemize}
+	
+	\vspace{0.5cm}
+	\textbf{Полный код системы представлен в результатах работы \ref{sec:introduction}}.
+	
+	
+	\newpage
+	\section{Результаты работы}
+	
+	\par Результат корректной работы представлен на Рис. 3, 4, 5, 6. 
+
+	\begin{center}
+		\includegraphics[width=\linewidth]{/Users/Seva/Polytech/ЭС/yes.png} \\
+		Рис. 3: Крайний левый лист
+	\end{center}
+	\vspace{0.5cm}
+	
+	\begin{center}
+		\includegraphics[width=\linewidth]{/Users/Seva/Polytech/ЭС/no.png} \\
+		Рис. 4: Крайний правый лист
+	\end{center}
+	\vspace{0.5cm}
+	
+		\begin{center}
+		\includegraphics[width=\linewidth]{/Users/Seva/Polytech/ЭС/s.png} \\
+		Рис. 5: Самый короткий путь
+	\end{center}
+	\vspace{0.5cm}
+	
+	\begin{center}
+		\includegraphics[width=\linewidth]{/Users/Seva/Polytech/ЭС/long.png} \\
+		Рис. 6: Самый длинный путь 
+	\end{center}
+	\vspace{0.5cm}
+	
+	\par Пример некорректного ввода представлен на Рис. 7. Программа повторяет вопрос до тех пор, пока не получит корректный ответ. 
+	
+	\begin{center}
+		\includegraphics[width=\linewidth]{/Users/Seva/Polytech/ЭС/e.png} \\
+		Рис. 7: Пример некорректного ввода
+	\end{center}
+
+		
+		\newpage
+		\section* {Заключение}
+		\addcontentsline{toc}{section}{Заключение}
+		В рамках выполнения работы была успешно разработана и реализована экспертная система для выбора пиццы. Система полностью соответствует техническому заданию: модель представления знаний продукционная, тип дерева решений бинарное, размер дерева 36 узлов и 5 уровней.
+		\par Главные достоинства этой программы - это высокая скорость работы (результат максимум за 5 шагов), простота модификации базы знаний, надежность (гарантированное завершение), а также полное покрытие выбранной темы. 
+		\par К минусам работы относиться ограниченный набор параметров выбора и возможность давать ответы бинарного формата да/нет, а также не предусмотрен учет дополнительных факторов. 
+		\par К возможным доработкам, относиться возможность добавление системы рейтингов и отзывов. Расширение предметной области, а именно: включение других категорий блюд и учет сезонного меню.
+		
+		\newpage
+		\section* {Список материалов}
+		\addcontentsline{toc}{section}{Список материалов}
+		\vspace{-1.1cm}
+		\begin{thebibliography}{9}
+			
+			\bibitem{1}
+			Секция $\textquotedblleft$ Телематика $\textquotedblright$. Текст электронный, ссылка на сайт:\\ \url{https://tema.spbstu.ru/tgraph/} (дата обращения: 08.05.2025).
+			
+			\bibitem{2}
+			Новиков Ф.А. Дискретная математика для программистов. Учебник для вузов.  3-е издание. – Санкт-Петербург: Питер, 2009 г. – 384 стр.
+			
+			\bibitem{3}
+			Сайт пиццерии Pizza Mafia. Текст электронный, ссылка на сайт:\\ \url{https://3332222.ru} (дата обращения: 20.05.2025).
+			
+			\bibitem{4}
+			CLIPS $-$ Рувики: Интернет-энциклопедия. Текст электронный, ссылка на сайт:\\ \url{https://ru.ruwiki.ru/wiki/CLIPS} (дата обращения: 20.05.2025).
+			
+			\bibitem{5}
+			НОУ ИНТУИТ | Интеллектуальные робототехнические системы. Лекция 7: Практическая разработка экспертных систем в среде CLIPS. Текст электронный, ссылка на сайт:\\ \url{https://intuit.ru/studies/courses/46/46/lecture/1380?page=2} (дата обращения: 20.05.2025).
+			
+			
+		\end{thebibliography}
+		
+		\newpage
+		\section* {Приложение. Полный код системы}
+		\addcontentsline{toc}{section}{Приложение. Полный код системы}
+		\label{sec:introduction}
+		\begin{verbatim}
+			(deffunction member (?item $?list)
+			(if (lexemep ?item)
+			then (bind ?item (lowcase ?item)))
+			(member$ ?item ?list))
+			
+			(deffunction ask-question (?question $?allowed-values)
+			(printout t ?question)
+			(bind ?answer (read))
+			(if (lexemep ?answer)
+			then (bind ?answer (lowcase ?answer)))
+			(while (not (member ?answer ?allowed-values)) do
+			(printout t ?question)
+			(bind ?answer (read))
+			(if (lexemep ?answer)
+			then (bind ?answer (lowcase ?answer))))
+			?answer)
+			
+			(deffunction yesno (?question)
+			(bind ?response (ask-question ?question да нет д н))
+			(if (or (eq ?response да) (eq ?response д))
+			then да
+			else нет))
+			
+			(defrule restart-system
+			?r <- (restart)
+			=>
+			(retract ?r)
+			(printout t "Хотите выбрать другую пиццу? (да/нет): ")
+			(bind ?answer (read))
+			(if (or (eq ?answer да) (eq ?answer д)) then
+			(reset)
+			(assert (size-large (yesno "Пицца большого размера? (35-40см) (да/нет) - ")))
+			else
+			(printout t crlf "Приятного аппетита!" crlf)
+			(halt)))
+			
+			(defrule print-rec
+			(declare (salience 1000))
+			?rec <- (rec ?pizza)
+			=>
+			(printout t crlf crlf "=== ВАША ИДЕАЛЬНАЯ ПИЦЦА ===" crlf)
+			(printout t "Рекомендуем: " ?pizza crlf crlf)
+			(retract ?rec)
+			(assert (restart)))
+			
+			(defrule start-system ""
+			(not (size-large ?))
+			(not (rec ?))
+			(not (restart ?)) =>
+			(printout t crlf "=== ВЫБОР ИДЕАЛЬНОЙ ПИЦЦЫ ===" crlf)
+			(printout t "Ответьте на несколько вопросов" crlf crlf)
+			(assert (size-large (yesno "Пицца большого размера? (35-40см) (да/нет) - "))))
+			
+			;;; Основные правила выбора пиццы
+			
+			(defrule size-large-no ""
+			(size-large нет)
+			(not (rec ?)) =>
+			(assert (size-medium (yesno "Пицца среднего размера? (30см) (да/нет) - "))))
+			
+			(defrule size-medium-no ""
+			(size-medium нет)
+			(not (rec ?)) =>
+			(assert (dough-thin-25 (yesno "Предпочитаете тонкое тесто? (да/нет) - "))))
+			
+			(defrule size-medium-yes ""
+			(size-medium да)
+			(not (rec ?)) =>
+			(assert (dough-thin-30 (yesno "Предпочитаете тонкое тесто? (да/нет) - "))))
+			
+			(defrule size-large-yes ""
+			(size-large да)
+			(not (rec ?)) =>
+			(assert (dough-thin-40 (yesno "Предпочитаете тонкое тесто? (да/нет) - "))))
+			
+			;;; Ветка для пиццы 25см
+			(defrule dough-thin-25-no ""
+			(dough-thin-25 нет)
+			(not (rec ?)) =>
+			(assert (seafood-25 (yesno "Любите морепродукты? (да/нет) - "))))
+			
+			(defrule dough-thin-25-yes ""
+			(dough-thin-25 да)
+			(not (rec ?)) =>
+			(assert (meat-25 (yesno "Любите мясные начинки? (да/нет) - "))))
+			
+			(defrule seafood-25-yes ""
+			(seafood-25 да)
+			(not (rec ?)) =>
+			(assert (rec "Том ям с креветками 25см (толстое с сыром)")))
+			
+			(defrule seafood-25-no ""
+			(seafood-25 нет)
+			(not (rec ?)) =>
+			(assert (rec "С лососем и рукколой 25см (толстое с сыром)")))
+			
+			(defrule meat-25-yes ""
+			(meat-25 да)
+			(not (rec ?)) =>
+			(assert (spicy-25 (yesno "Любите острое? (да/нет) - "))))
+			
+			(defrule meat-25-no ""
+			(meat-25 нет)
+			(not (rec ?)) =>
+			(assert (veg-25 (yesno "Вегетарианская? (да/нет) - "))))
+			
+			(defrule spicy-25-yes ""
+			(spicy-25 да)
+			(not (rec ?)) =>
+			(assert (rec "Горыныч 25см (толстое с сыром) острая")))
+			
+			(defrule spicy-25-no ""
+			(spicy-25 нет)
+			(not (rec ?)) =>
+			(assert (rec "Охотничья 25см (толстое с сыром)")))
+			
+			(defrule veg-25-yes ""
+			(veg-25 да)
+			(not (rec ?)) =>
+			(assert (rec "4 сыра 25см (толстое с сыром) вегетарианская")))
+			
+			(defrule veg-25-no ""
+			(veg-25 нет)
+			(not (rec ?)) =>
+			(assert (rec "Джорджия 25см (толстое с сыром) вегетарианская")))
+			
+			;;; Ветка для пиццы 30см
+			(defrule dough-thin-30-no ""
+			(dough-thin-30 нет)
+			(not (rec ?)) =>
+			(assert (seafood-30 (yesno "Любите морепродукты? (да/нет) - "))))
+			
+			(defrule dough-thin-30-yes ""
+			(dough-thin-30 да)
+			(not (rec ?)) =>
+			(assert (meat-30 (yesno "Любите мясные начинки? (да/нет) - "))))
+			
+			(defrule seafood-30-yes ""
+			(seafood-30 да)
+			(not (rec ?)) =>
+			(assert (rec "Том ям с креветками 30см (толстое с сыром)")))
+			
+			(defrule seafood-30-no ""
+			(seafood-30 нет)
+			(not (rec ?)) =>
+			(assert (rec "С лососем и рукколой 30см (толстое с сыром)")))
+			
+			(defrule meat-30-yes ""
+			(meat-30 да)
+			(not (rec ?)) =>
+			(assert (spicy-30 (yesno "Любите острое? (да/нет) - "))))
+			
+			(defrule meat-30-no ""
+			(meat-30 нет)
+			(not (rec ?)) =>
+			(assert (veg-30 (yesno "Вегетарианская? (да/нет) - "))))
+			
+			(defrule spicy-30-yes ""
+			(spicy-30 да)
+			(not (rec ?)) =>
+			(assert (rec "Пепперони Пиканто 30см (толстое с сыром) острая")))
+			
+			(defrule spicy-30-no ""
+			(spicy-30 нет)
+			(not (rec ?)) =>
+			(assert (rec "Сырная с цыплёнком 30см (толстое с сыром)")))
+			
+			(defrule veg-30-yes ""
+			(veg-30 да)
+			(not (rec ?)) =>
+			(assert (rec "4 сыра 30см (толстое с сыром) вегетарианская")))
+			
+			(defrule veg-30-no ""
+			(veg-30 нет)
+			(not (rec ?)) =>
+			(assert (rec "Груша горгондзола 30см (толстое с сыром)")))
+			
+			;;; Ветка для пиццы 35-40см
+			(defrule dough-thin-40-no ""
+			(dough-thin-40 нет)
+			(not (rec ?)) =>
+			(assert (seafood-40 (yesno "Любите морепродукты? (да/нет) - "))))
+			
+			(defrule dough-thin-40-yes ""
+			(dough-thin-40 да)
+			(not (rec ?)) =>
+			(assert (meat-40 (yesno "Любите мясные начинки? (да/нет) - "))))
+			
+			(defrule seafood-40-yes ""
+			(seafood-40 да)
+			(not (rec ?)) =>
+			(assert (rec "Том ям с креветками 35-40см (толстое с сыром)")))
+			
+			(defrule seafood-40-no ""
+			(seafood-40 нет)
+			(not (rec ?)) =>
+			(assert (rec "С лососем и рукколой 35-40см (толстое с сыром)")))
+			
+			(defrule meat-40-yes ""
+			(meat-40 да)
+			(not (rec ?)) =>
+			(assert (spicy-40 (yesno "Любите острое? (да/нет) - "))))
+			
+			(defrule meat-40-no ""
+			(meat-40 нет)
+			(not (rec ?)) =>
+			(assert (veg-40 (yesno "Вегетарианская? (да/нет) - "))))
+			
+			(defrule spicy-40-yes ""
+			(spicy-40 да)
+			(not (rec ?)) =>
+			(assert (rec "Биф хот чили пепперони 35-40см (толстое с сыром)")))
+			
+			(defrule spicy-40-no ""
+			(spicy-40 нет)
+			(not (rec ?)) =>
+			(assert (rec "Мясная с грибами 35-40см (толстое с сыром)")))
+			
+			(defrule veg-40-yes ""
+			(veg-40 да)
+			(not (rec ?)) =>
+			(assert (rec "4 сыра 35-40см (толстое с сыром) вегетарианская")))
+			
+			(defrule veg-40-no ""
+			(veg-40 нет)
+			(not (rec ?)) =>
+			(assert (rec "Маргарита 35-40см (толстое с сыром) вегетарианская")))
+			
+			
+		\end{verbatim}
+		
+		
+	\end{document}

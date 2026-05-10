@@ -1,0 +1,519 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Safari/605.1.15" version="27.1.6" pages="2">
+  <diagram name="Страница — 1" id="T00aN0QVMx7zx2830JP3">
+    <mxGraphModel dx="2326" dy="2173" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="1FPR2-ef-CqnSm5WVEZD-849" value="" style="endArrow=none;html=1;rounded=0;strokeColor=default;dashed=1;dashPattern=1 4;strokeWidth=4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" target="3LPt1cjJ0nEMbNoC1JF1-27" edge="1" source="3LPt1cjJ0nEMbNoC1JF1-19">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1380" y="1310" as="sourcePoint" />
+            <mxPoint x="2052" y="1110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1FPR2-ef-CqnSm5WVEZD-850" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="3LPt1cjJ0nEMbNoC1JF1-29" target="3LPt1cjJ0nEMbNoC1JF1-27" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2760" y="1320" as="sourcePoint" />
+            <mxPoint x="2050" y="1130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1FPR2-ef-CqnSm5WVEZD-879" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;dashed=1;dashPattern=1 4;strokeWidth=4;" parent="1" source="3LPt1cjJ0nEMbNoC1JF1-25" target="3LPt1cjJ0nEMbNoC1JF1-22" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1391" y="1790" as="sourcePoint" />
+            <mxPoint x="1486" y="1750" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1FPR2-ef-CqnSm5WVEZD-880" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="3LPt1cjJ0nEMbNoC1JF1-18" target="3LPt1cjJ0nEMbNoC1JF1-22" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1561" y="1790" as="sourcePoint" />
+            <mxPoint x="1486" y="1750" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1FPR2-ef-CqnSm5WVEZD-883" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;dashed=1;dashPattern=1 4;strokeWidth=4;" parent="1" source="3LPt1cjJ0nEMbNoC1JF1-22" target="3LPt1cjJ0nEMbNoC1JF1-23" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2240" y="1710" as="sourcePoint" />
+            <mxPoint x="2420" y="1600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1FPR2-ef-CqnSm5WVEZD-884" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="3LPt1cjJ0nEMbNoC1JF1-23" target="3LPt1cjJ0nEMbNoC1JF1-26" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2420" y="1600" as="sourcePoint" />
+            <mxPoint x="2590" y="1710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1FPR2-ef-CqnSm5WVEZD-887" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;dashed=1;dashPattern=1 4;strokeWidth=4;" parent="1" source="3LPt1cjJ0nEMbNoC1JF1-30" target="3LPt1cjJ0nEMbNoC1JF1-26" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2501" y="1890" as="sourcePoint" />
+            <mxPoint x="2585" y="1869" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1FPR2-ef-CqnSm5WVEZD-888" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="3LPt1cjJ0nEMbNoC1JF1-28" target="3LPt1cjJ0nEMbNoC1JF1-26" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2670" y="1890" as="sourcePoint" />
+            <mxPoint x="2585" y="1869" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1FPR2-ef-CqnSm5WVEZD-889" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;dashed=1;dashPattern=1 4;strokeWidth=4;" parent="1" source="3LPt1cjJ0nEMbNoC1JF1-24" target="3LPt1cjJ0nEMbNoC1JF1-28" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2580" y="2120" as="sourcePoint" />
+            <mxPoint x="2660" y="2070" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1FPR2-ef-CqnSm5WVEZD-891" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;dashed=1;dashPattern=1 4;strokeWidth=4;" parent="1" source="3LPt1cjJ0nEMbNoC1JF1-23" target="3LPt1cjJ0nEMbNoC1JF1-29" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2420" y="1550" as="sourcePoint" />
+            <mxPoint x="2760" y="1360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-19" value="&lt;span style=&quot;font-size: 16px; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;Проверьте физическое подключение кабеля к ПК и роутеру. Попробуйте другой кабель.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=center;" vertex="1" parent="1">
+          <mxGeometry x="1620" y="1180" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-20" value="&lt;span style=&quot;font-size: 16px; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;Сетевой адаптер отключен или неисправен. Включите его в &quot;Сетевых подключениях&quot;.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=center;" vertex="1" parent="1">
+          <mxGeometry x="2530" y="2200" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-22" value="&lt;strong style=&quot;font-size: 16px; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;IP-адрес является статическим (не из пула вашего роутера)?&lt;/strong&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="1391" y="1590" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-24" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-size: 16px;&quot;&gt;Запустите службу &quot;DHCP-клиент&quot; и установите для нее тип запуска &quot;Автоматически&quot;.&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=center;" vertex="1" parent="1">
+          <mxGeometry x="2360" y="2000" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-26" value="&lt;strong style=&quot;font-size: 16px; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;Проблема наблюдается только на этом одном компьютере?&lt;/strong&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="2150" y="1590" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-27" value="&lt;span style=&quot;font-size: 16px; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;&lt;b&gt;Индикатор сетевой карты горит или мигает?&lt;/b&gt;&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="1950" y="990" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-30" value="&lt;span style=&quot;font-size: 16px; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;&lt;b&gt;Вы можете получить IP-адрес, подключившись к другому роутеру?&lt;/b&gt;&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="1950" y="1780" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-31" value="&lt;strong style=&quot;font-size: 16px; text-align: start; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;Команда&amp;nbsp;&lt;code style=&quot;box-sizing: border-box; font-family: var(--ds-font-family-code); border-radius: 6px; align-items: center; padding: 0px 5px; display: inline-flex; font-size: 0.875em !important;&quot;&gt;ipconfig /release&lt;/code&gt;&amp;nbsp;выполняется без ошибок?&lt;/strong&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="2650" y="2000" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-32" value="&lt;strong style=&quot;font-size: 16px; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;Вы можете войти в веб-интерфейс проблемного роутера?&lt;/strong&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="2050" y="2000" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-33" value="&lt;strong style=&quot;font-size: 16px; text-align: start; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;Команда&amp;nbsp;&lt;code style=&quot;box-sizing: border-box; font-family: var(--ds-font-family-code); border-radius: 6px; align-items: center; padding: 0px 5px; display: inline-flex; font-size: 0.875em !important;&quot;&gt;ipconfig /renew&lt;/code&gt;&amp;nbsp;завершается успешно?&lt;/strong&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="2870" y="2200" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-34" value="&lt;strong style=&quot;font-size: 16px; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;DHCP-сервер включен в настройках роутера?&lt;/strong&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="2090" y="2200" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-35" value="&lt;span style=&quot;font-size: 16px; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;Конфликт IP-адресов. Назначьте статическим устройствам адреса вне пула или настройте резервирование в роутере.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="2370" y="2780" width="240" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-36" value="&lt;strong style=&quot;font-size: 16px; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;Настроен ли корректный диапазон адресов (пул) в настройках DHCP?&lt;/strong&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="2250" y="2390" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-37" value="&lt;strong style=&quot;font-size: 16px; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;В настройках сетевого адаптера выбрано &quot;Получить IP-адрес автоматически&quot;?&lt;/strong&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="2670" y="2580" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-38" value="&lt;strong style=&quot;font-size: 16px; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;Есть ли в сети устройства со статическим IP, входящим в DHCP-пул?&lt;/strong&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="2310" y="2580" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-39" value="&lt;strong style=&quot;font-size: 16px; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;Отключение брандмауэра и антивируса на время помогает получить адрес?&lt;/strong&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="2770" y="2390" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-40" value="&lt;span style=&quot;font-size: 16px; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;Критический сбой в работе роутера. Выполните сброс настроек к заводским и настройте его заново.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="1810" y="2960" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-41" value="&lt;strong style=&quot;font-size: 16px; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;Количество устройств в сети превышает размер DHCP-пула?&lt;/strong&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="2040" y="2780" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-42" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="3LPt1cjJ0nEMbNoC1JF1-21" target="3LPt1cjJ0nEMbNoC1JF1-29">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="3120" y="1550" as="sourcePoint" />
+            <mxPoint x="2760" y="1360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-29" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 16px; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;&lt;b&gt;IP-адрес равен 0.0.0.0?&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="2210" y="1180" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-21" value="&lt;span style=&quot;font-size: 16px; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;DHCP-клиент не запущен. Включите сетевой адаптер в настройках ОС.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=center;" vertex="1" parent="1">
+          <mxGeometry x="2600" y="1360" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-23" value="&lt;strong style=&quot;font-size: 16px; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;IP-адрес находится в диапазоне 169.254.X.X (APIPA)?&lt;/strong&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="1700" y="1380" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-18" value="&lt;span style=&quot;font-size: 16px; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;На устройстве настроен статический IP. Для использования DHCP выберите &quot;Получить IP-адрес автоматически&quot;.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=center;" vertex="1" parent="1">
+          <mxGeometry x="1590" y="1780" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-25" value="&lt;span style=&quot;font-size: 16px; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;IP-адрес получен корректно. Проблема не в DHCP. Ищите причину в DNS, шлюзе или подключении к интернету.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=center;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="1780" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-28" value="&lt;strong style=&quot;font-size: 16px; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;Служба &quot;DHCP-клиент&quot; запущена? (Проверить в services.msc)&lt;/strong&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="2380" y="1780" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-51" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="3LPt1cjJ0nEMbNoC1JF1-31" target="3LPt1cjJ0nEMbNoC1JF1-28">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2780" y="2060" as="sourcePoint" />
+            <mxPoint x="2920" y="2000" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-52" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;dashed=1;dashPattern=1 4;strokeWidth=4;" edge="1" parent="1" source="3LPt1cjJ0nEMbNoC1JF1-20" target="3LPt1cjJ0nEMbNoC1JF1-31">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2550" y="1921" as="sourcePoint" />
+            <mxPoint x="2644" y="1840" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-53" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="3LPt1cjJ0nEMbNoC1JF1-33" target="3LPt1cjJ0nEMbNoC1JF1-31">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2940" y="2270" as="sourcePoint" />
+            <mxPoint x="3040" y="2180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-54" value="&lt;span style=&quot;font-size: 16px; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;Проблема была во временном сбое или кэше. IP-адрес должен быть получен.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="3080" y="2390" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-55" value="&lt;span style=&quot;font-size: 16px; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;Включите опцию &quot;Получить IP-адрес автоматически&quot; в свойствах адаптера.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="2670" y="2780" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-56" value="&lt;span style=&quot;font-size: 16px; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;Возможна сложная программная или аппаратная неисправность. Попробуйте обновить драйверы, проверить ПК на другом рабочем месте или загрузиться с LiveOS.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="2980" y="2780" width="280" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-57" value="&lt;span style=&quot;font-size: 16px; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;Настройте диапазон адресов для раздачи (например, 192.168.1.100 - 192.168.1.200).&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="1940" y="2580" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-58" value="&lt;span style=&quot;font-size: 16px; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;Включите DHCP-сервер в настройках LAN/DHCP вашего роутера.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="1790" y="2390" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-59" value="&lt;span style=&quot;font-size: 16px; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;Роутер не отвечает. Выполните его полную перезагрузку (отключите питание на 30 секунд).&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="1640" y="2200" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-60" value="&lt;span style=&quot;font-size: 16px; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;Межсетевой экран блокирует DHCP-запросы. Настройте исключения для UDP-портов 67/68.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="3020" y="2580" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-61" value="&lt;span style=&quot;font-size: 16px; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; text-align: left;&quot;&gt;Проблема на стороне клиентских устройств. Проверьте их настройки массово.&lt;span class=&quot;Apple-converted-space&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/span&gt;&lt;em style=&quot;font-size: 16px; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; text-align: left;&quot;&gt;&lt;span&gt;(Редкий случай)&lt;/span&gt;&lt;/em&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="1580" y="2000" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-62" value="&lt;span style=&quot;font-size: 16px; caret-color: rgb(15, 17, 21); color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;DHCP-пул исчерпан. Увеличьте диапазон адресов в настройках роутера.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="2230" y="2960" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-63" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="3LPt1cjJ0nEMbNoC1JF1-54" target="3LPt1cjJ0nEMbNoC1JF1-33">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="3230" y="2280" as="sourcePoint" />
+            <mxPoint x="3060" y="2190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-64" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;dashed=1;dashPattern=1 4;strokeWidth=4;" edge="1" parent="1" source="3LPt1cjJ0nEMbNoC1JF1-39" target="3LPt1cjJ0nEMbNoC1JF1-33">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2930" y="2270" as="sourcePoint" />
+            <mxPoint x="3030" y="2180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-65" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="3LPt1cjJ0nEMbNoC1JF1-60" target="3LPt1cjJ0nEMbNoC1JF1-39">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="3320" y="2530" as="sourcePoint" />
+            <mxPoint x="3160" y="2460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-66" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="3LPt1cjJ0nEMbNoC1JF1-56" target="3LPt1cjJ0nEMbNoC1JF1-37">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="3220" y="2630" as="sourcePoint" />
+            <mxPoint x="3060" y="2560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-67" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;dashed=1;dashPattern=1 4;strokeWidth=4;" edge="1" parent="1" source="3LPt1cjJ0nEMbNoC1JF1-55" target="3LPt1cjJ0nEMbNoC1JF1-37">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="3230" y="2850" as="sourcePoint" />
+            <mxPoint x="3070" y="2780" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-68" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;dashed=1;dashPattern=1 4;strokeWidth=4;" edge="1" parent="1" source="3LPt1cjJ0nEMbNoC1JF1-39" target="3LPt1cjJ0nEMbNoC1JF1-37">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2920" y="2860" as="sourcePoint" />
+            <mxPoint x="2760" y="2790" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-69" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;dashed=1;dashPattern=1 4;strokeWidth=4;" edge="1" parent="1" source="3LPt1cjJ0nEMbNoC1JF1-61" target="3LPt1cjJ0nEMbNoC1JF1-30">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2430" y="1911" as="sourcePoint" />
+            <mxPoint x="2720" y="1840" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-70" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="3LPt1cjJ0nEMbNoC1JF1-32" target="3LPt1cjJ0nEMbNoC1JF1-30">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2230" y="2090" as="sourcePoint" />
+            <mxPoint x="2400" y="2020" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-71" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;dashed=1;dashPattern=1 4;strokeWidth=4;" edge="1" parent="1" source="3LPt1cjJ0nEMbNoC1JF1-59" target="3LPt1cjJ0nEMbNoC1JF1-32">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2230" y="2260" as="sourcePoint" />
+            <mxPoint x="2380" y="2230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-72" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="3LPt1cjJ0nEMbNoC1JF1-34" target="3LPt1cjJ0nEMbNoC1JF1-32">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2500" y="2280" as="sourcePoint" />
+            <mxPoint x="2400" y="2220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-73" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;dashed=1;dashPattern=1 4;strokeWidth=4;" edge="1" parent="1" source="3LPt1cjJ0nEMbNoC1JF1-58" target="3LPt1cjJ0nEMbNoC1JF1-34">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2330" y="2310" as="sourcePoint" />
+            <mxPoint x="2500" y="2240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-74" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="3LPt1cjJ0nEMbNoC1JF1-36" target="3LPt1cjJ0nEMbNoC1JF1-34">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2600" y="2330" as="sourcePoint" />
+            <mxPoint x="2500" y="2240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-75" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;dashed=1;dashPattern=1 4;strokeWidth=4;" edge="1" parent="1" source="3LPt1cjJ0nEMbNoC1JF1-36" target="3LPt1cjJ0nEMbNoC1JF1-57">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2500" y="2440" as="sourcePoint" />
+            <mxPoint x="2740" y="2390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-76" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="3LPt1cjJ0nEMbNoC1JF1-36" target="3LPt1cjJ0nEMbNoC1JF1-38">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2861" y="2520" as="sourcePoint" />
+            <mxPoint x="2580" y="2590" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-77" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="3LPt1cjJ0nEMbNoC1JF1-35" target="3LPt1cjJ0nEMbNoC1JF1-38">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="3081" y="2460" as="sourcePoint" />
+            <mxPoint x="2800" y="2530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-78" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;dashed=1;dashPattern=1 4;strokeWidth=4;" edge="1" parent="1" source="3LPt1cjJ0nEMbNoC1JF1-41" target="3LPt1cjJ0nEMbNoC1JF1-38">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2540" y="2810" as="sourcePoint" />
+            <mxPoint x="2595" y="2740" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-79" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="3LPt1cjJ0nEMbNoC1JF1-41" target="3LPt1cjJ0nEMbNoC1JF1-62">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2380" y="2820" as="sourcePoint" />
+            <mxPoint x="2710" y="2750" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3LPt1cjJ0nEMbNoC1JF1-80" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;dashed=1;dashPattern=1 4;strokeWidth=4;" edge="1" parent="1" source="3LPt1cjJ0nEMbNoC1JF1-40" target="3LPt1cjJ0nEMbNoC1JF1-41">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2350" y="3010" as="sourcePoint" />
+            <mxPoint x="2680" y="2940" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="mpA0LUVSdGH45ThUWCJg" name="Страница — 2">
+    <mxGraphModel dx="946" dy="652" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-2" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+          <mxGeometry x="90" y="340" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-14" value="Корзина 4" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="95" y="340" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-15" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+          <mxGeometry x="90" y="290" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-16" value="Корзина 3" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="95" y="290" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-17" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+          <mxGeometry x="90" y="240" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-18" value="Корзина 2" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="95" y="240" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-19" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+          <mxGeometry x="90" y="190" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-20" value="Корзина 1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="95" y="190" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-21" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+          <mxGeometry x="90" y="540" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-22" value="Корзина 8" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="95" y="540" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-23" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+          <mxGeometry x="90" y="490" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-24" value="Корзина 7" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="95" y="490" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-25" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+          <mxGeometry x="90" y="440" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-26" value="Корзина 6" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="95" y="440" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-27" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+          <mxGeometry x="90" y="390" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-28" value="Корзина 5" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="95" y="390" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-29" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+          <mxGeometry x="95" y="740" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-30" value="Корзина 12" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="100" y="740" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-31" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+          <mxGeometry x="95" y="690" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-32" value="Корзина 11" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="100" y="690" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-33" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+          <mxGeometry x="95" y="640" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-34" value="Корзина 10" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="100" y="640" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-35" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+          <mxGeometry x="95" y="590" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-36" value="Корзина 9" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="100" y="590" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-40" value="&amp;lt;пусто&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="255" y="194" width="90" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-44" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="255" y="292" width="90" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-45" value="&amp;lt;пусто&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="250" y="289" width="100" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-46" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="255" y="342" width="90" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-47" value="забавлять" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="250" y="339" width="100" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-48" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="255" y="393" width="90" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-71" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="cfZwjDKmKU_m2alPeSaP-49" target="cfZwjDKmKU_m2alPeSaP-65" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-49" value="какая" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="250" y="390" width="100" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-50" value="&lt;div style=&quot;text-align: start;&quot;&gt;думать&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="255" y="443" width="90" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-52" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="255" y="491" width="90" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-53" value="уважать" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="250" y="488" width="100" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-54" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="255" y="589" width="90" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-55" value="&amp;lt;пусто&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="250" y="586" width="100" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-56" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="255" y="539" width="90" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-70" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="cfZwjDKmKU_m2alPeSaP-57" target="cfZwjDKmKU_m2alPeSaP-69" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-57" value="не" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="250" y="536" width="100" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-58" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="255" y="643" width="90" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-59" value="себя" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="250" y="640" width="100" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-60" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="255" y="691" width="90" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-61" value="мог" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="250" y="688" width="100" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-62" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="255" y="741" width="90" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-63" value="&amp;lt;пусто&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="250" y="738" width="100" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-64" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="385" y="393" width="90" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-65" value="он" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="380" y="390" width="100" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-68" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="380" y="539" width="90" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="cfZwjDKmKU_m2alPeSaP-69" value="день" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="375" y="536" width="100" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="eSgM1bmxsn5jxKaDG46m-1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="255" y="240" width="90" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="eSgM1bmxsn5jxKaDG46m-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="eSgM1bmxsn5jxKaDG46m-3" target="eSgM1bmxsn5jxKaDG46m-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eSgM1bmxsn5jxKaDG46m-3" value="наука" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="250" y="237" width="100" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="eSgM1bmxsn5jxKaDG46m-4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="385" y="240" width="90" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="eSgM1bmxsn5jxKaDG46m-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="eSgM1bmxsn5jxKaDG46m-6" target="eSgM1bmxsn5jxKaDG46m-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eSgM1bmxsn5jxKaDG46m-6" value="скука" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="380" y="237" width="100" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="eSgM1bmxsn5jxKaDG46m-7" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="515" y="240" width="90" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="eSgM1bmxsn5jxKaDG46m-8" value="самых" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="510" y="237" width="100" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="eSgM1bmxsn5jxKaDG46m-10" value="h: 1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="190" y="192" width="40" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="eSgM1bmxsn5jxKaDG46m-11" value="h: 2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="190" y="241" width="40" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="eSgM1bmxsn5jxKaDG46m-12" value="h: 3" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="190" y="290" width="40" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="eSgM1bmxsn5jxKaDG46m-13" value="h: 4" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="190" y="339" width="40" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="eSgM1bmxsn5jxKaDG46m-14" value="h: 5" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="190" y="390" width="40" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="eSgM1bmxsn5jxKaDG46m-15" value="h: 6" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="190" y="439" width="40" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="eSgM1bmxsn5jxKaDG46m-16" value="h: 7" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="190" y="488" width="40" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="eSgM1bmxsn5jxKaDG46m-17" value="h: 8" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="190" y="537" width="40" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="eSgM1bmxsn5jxKaDG46m-18" value="h: 9" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="190" y="590" width="40" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="eSgM1bmxsn5jxKaDG46m-19" value="h: 10" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="190" y="642" width="40" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="eSgM1bmxsn5jxKaDG46m-20" value="h: 11" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="190" y="694" width="40" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="eSgM1bmxsn5jxKaDG46m-21" value="h: 12" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="190" y="742" width="40" height="26" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
